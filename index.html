@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Fire MAX × Ben 10</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050a05;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #080d08;
+    border-bottom: 2px solid #39ff14;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #39ff14;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #39ff14;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background:
+    linear-gradient(90deg, #000 15%, transparent),
+    url("https://placehold.co/1600x900/101a10/39ff14?text=FREE+FIRE+MAX+X+BEN+10")
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: #39ff14;
+}
+
+.hero h3 {
+    color: #39ff14;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #39ff14;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    box-shadow: 0 0 20px #39ff14;
+}
+
+/* COMMON SECTIONS */
+section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+}
+
+section h2 span {
+    color: #39ff14;
+}
+
+/* CHARACTERS */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    width: 280px;
+    background: #111a11;
+    border: 1px solid #39ff14;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 25px #39ff14;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #39ff14;
+    margin: 18px;
+}
+
+.card p {
+    color: #ccc;
+    padding: 0 15px 25px;
+}
+
+/* FEATURES */
+.features {
+    background: #101710;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.feature {
+    width: 280px;
+    padding: 35px 20px;
+    background: #080d08;
+    border-bottom: 3px solid #39ff14;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 15px #39ff14;
+}
+
+.feature h3 {
+    color: #39ff14;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+/* ABOUT */
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #ccc;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+/* FOOTER */
+footer {
+    background: #030603;
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid #39ff14;
+    color: #aaa;
+    line-height: 2;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero {
+        padding: 40px 7%;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FF MAX <span>× BEN 10</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#characters">Aliens</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>FREE FIRE MAX <br>
+        <span>× BEN 10</span></h1>
+
+        <h3>THE ULTIMATE ALIEN BATTLE BEGINS!</h3>
+
+        <p>
+            
+        </p>
+
+        <a href="#characters" class="btn">EXPLORE NOW</a>
+    </div>
+</section>
+
+<!-- ALIENS -->
+<section class="characters" id="characters">
+    <h2>MEET THE <span>ALIENS</span></h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://placehold.co/300x350/111111/39ff14?text=HEATBLAST"
+            alt="Heatblast">
+            <h3>HEATBLAST</h3>
+            <p>Master of Fire and Destruction.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/300x350/111111/39ff14?text=FOUR+ARMS"
+            alt="Four Arms">
+            <h3>FOUR ARMS</h3>
+            <p>Unmatched Strength and Power.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/300x350/111111/39ff14?text=XLR8"
+            alt="XLR8">
+            <h3>XLR8</h3>
+            <p>The Fastest Alien in Battle.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+    <h2>EPIC <span>FEATURES</span></h2>
+
+    <div class="feature-container">
+
+        <div class="feature">
+            <h3>⚡ Alien Powers</h3>
+            <p>Discover incredible alien abilities.</p>
+        </div>
+
+        <div class="feature">
+            <h3>🔥 Epic Skins</h3>
+            <p>Explore futuristic Ben 10 inspired outfits.</p>
+        </div>
+
+        <div class="feature">
+            <h3>🎮 Battle Mode</h3>
+            <p>Experience intense survival battles.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>ABOUT THE <span>COLLAB</span></h2>
+
+    <p>
+        Imagine Ben Tennyson entering the Free Fire MAX
+        battlefield with the power of the Omnitrix!
+        This fan-made concept combines two exciting
+        universes into one ultimate gaming experience.
+    </p>
+
+    <a href="#home" class="btn">BACK TO TOP</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Free Fire MAX × Ben 10</p>
+    <p>Fan-Made Concept Website | Not an Official Collaboration</p>
+</footer>
+
+</body>
+</html>
